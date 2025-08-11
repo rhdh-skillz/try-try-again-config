@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: try-try-again
+  labels:
+    app: try-try-again
+    backstage.io/kubernetes-id: try-try-again
+spec:
+  type: ClusterIP
+  selector:
+    app: try-try-again
+  ports:
+    - port: 
+      protocol: TCP
+      name: http

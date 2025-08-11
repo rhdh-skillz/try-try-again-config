@@ -1,0 +1,16 @@
+kind: Route
+apiVersion: route.openshift.io/v1
+metadata:
+  name: try-try-again
+  labels:
+    app: try-try-again
+    app.kubernetes.io/component: try-try-again
+    app.kubernetes.io/instance: try-try-again
+spec:
+  to:
+    kind: Service
+    name: try-try-again
+    weight: 100
+  port:
+    targetPort: http
+  wildcardPolicy: None

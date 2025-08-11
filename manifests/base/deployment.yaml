@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: try-try-again
+  labels:
+    app: try-try-again
+    backstage.io/kubernetes-id: try-try-again
+spec:
+  selector:
+    matchLabels:
+      app: try-try-again
+  template:
+    metadata:
+      labels:
+        app: try-try-again
+        backstage.io/kubernetes-id: try-try-again
+    spec:
+      containers:
+        - name: try-try-again
+          image: CHANGE_ME
+          ports:
+            - containerPort: 
+              name: http
+          livenessProbe:
+            httpGet:
+              port: 
+              path: 
+              scheme: HTTP
+            timeoutSeconds: 1
+            periodSeconds: 10
+            successThreshold: 1
+            failureThreshold: 3
+          readinessProbe:
+            httpGet:
+              port: 
+              path: 
+              scheme: HTTP
+            timeoutSeconds: 1
+            periodSeconds: 10
+            successThreshold: 1
+            failureThreshold: 3
+          resources:
+            limits:
+              cpu: 1
+              memory: 1024Mi

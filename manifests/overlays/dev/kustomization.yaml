@@ -1,0 +1,6 @@
+resources:
+  - ../../base
+
+images:
+  - name: CHANGE_ME
+    newName: quay.io/jcanter/demo/try-try-again:1.0
